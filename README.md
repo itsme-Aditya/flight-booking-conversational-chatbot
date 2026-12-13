@@ -5,7 +5,7 @@ An AI-powered conversational chatbot for flight booking and customer assistance 
 The chatbot integrates multiple cloud services, external APIs, and Large Language Models (LLMs) to provide intelligent conversational experiences for users while also improving chatbot performance through **missed utterance detection and analysis**.
 
 ## Demo Video
-[![Watch the demo](https://img.youtube.com/vi/hCbhScFCdYU/0.jpg)](https://youtu.be/hCbhScFCdYU)
+[![Watch the demo](https://img.youtube.com/vi/cMxOnf5oWko/0.jpg)](https://youtu.be/cMxOnf5oWko)
 
 ---
 
